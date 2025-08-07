@@ -2,15 +2,15 @@
   <div class="container" v-if="post">
     <h1>Edit Post</h1>
     <form action="#" method="post" @submit.prevent="onSubmit">
-      <div>
-        <label for="title">Title:</label>
-        <input type="text" required v-model="title">
+      <div class="mb-3">
+        <label for="title" class="form-label">Title:</label>
+        <input type="text" required v-model="title" class="form-control">
       </div>
-      <div>
-        <label for="body">Body:</label>
-        <textarea id="body" name="content" required v-model="body"></textarea>
+      <div class="mb-3">
+        <label for="body" class="form-label">Body:</label>
+        <textarea id="body" name="content" required v-model="body" class="form-control"></textarea>
       </div>
-      <button type="submit">Update Post</button>
+      <button type="submit" class="btn btn-primary">Update Post</button>
     </form>
   </div>
 </template>
