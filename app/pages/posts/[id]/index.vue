@@ -1,9 +1,8 @@
-<template>
-  <div class="container" v-if="post">
-    <h1>{{post.title}}</h1>
-    <p>{{post.body}}</p>
-    <NuxtLink to="/posts">Back to index</NuxtLink>
-  </div>
+<template lang="pug">
+  .container(v-if="post")
+    h1 {{post.title}}
+    p {{post.body}}
+    NuxtLink(to="/posts") Back to index
 </template>
 
 <script setup>

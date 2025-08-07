@@ -1,18 +1,14 @@
-<template>
-  <div class="container">
-    <h1>New Post</h1>
-    <form action="/posts" method="post" @submit.prevent="onSubmit">
-      <div class="mb-3">
-        <label for="title" class="form-label">Title:</label>
-        <input type="text" required v-model="title" class="form-control">
-      </div>
-      <div class="mb-3">
-        <label for="body" class="form-label">Body:</label>
-        <textarea id="body" name="content" required v-model="body" class="form-control"></textarea>
-      </div>
-      <button type="submit" class="btn btn-primary">Create Post</button>
-    </form>
-  </div>
+<template lang="pug">
+  .container
+    h1 New Post
+    form(action="/posts" method="post" @submit.prevent="onSubmit")
+      .mb-3
+        label.form-label(for="title") Title:
+        input.form-control(type="text" required v-model="title")
+      .mb-3
+        label.form-label(for="body") Body:
+        textarea.form-control(id="body" name="content" required v-model="body")
+      button.btn.btn-primary(type="submit") Create Post
 </template>
 
 <script setup>

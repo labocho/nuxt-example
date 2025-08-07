@@ -1,7 +1,4 @@
-<template>
-  <div>
-    <!-- <NuxtRouteAnnouncer />
-    <NuxtWelcome /> -->
-    <NuxtPage />
-  </div>
+<template lang="pug">
+  div
+    NuxtPage
 </template>
